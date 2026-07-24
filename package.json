@@ -15,14 +15,14 @@
   "author": "Dan Petro",
   "license": "GPLv3",
   "devDependencies": {
-    "electron": "^9.4.4",
-    "eslint": "^7.3.1",
+    "electron": "^39.8.5",
+    "eslint": "^7.32.0",
     "rxjs": "^6.5.4",
     "typescript": "^3.9.5"
   },
   "dependencies": {
-    "jimp": "^0.16.1",
-    "lodash": "^4.17.21",
-    "sharp": "^0.29.1"
+    "jimp": "^1.6.1",
+    "lodash": "^4.18.1",
+    "sharp": "^0.35.0"
   }
 }
